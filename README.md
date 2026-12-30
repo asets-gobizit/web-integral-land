@@ -1,5 +1,7 @@
 # Integral website
 
+Test address until the domain moves: https://asets-gobizit.github.io/web-integral-land/
+
 The website for www.integral.land: three plain HTML pages with one stylesheet and one small script. There is no build step. GitHub Pages serves the `main` branch as it is, so every push to `main` goes live.
 
 | File | Page |
